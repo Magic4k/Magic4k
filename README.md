@@ -2,11 +2,14 @@
   <img src="./banner.gif" alt="Mahmoud Ashraf - Software Engineer (Automation & QA)" width="100%" />
 </p>
 
-# Hi, I'm Mahmoud Ashraf
+<h1 align="center">Hi, I'm Mahmoud Ashraf</h1>
 
-**Software Engineer specializing in Automation & QA** | B.Sc. in Computer & Systems Engineering, Helwan University (2025, Very Good, 81%, Ranked 32nd).
+---
 
-I build web, mobile, and API automation systems in Python, inspect network traffic and HAR logs to isolate flaky flows, and develop full-stack web applications.
+### About Me
+Software Engineer specializing in **Automation & QA** with a B.Sc. in Computer & Systems Engineering from Helwan University (2025, Very Good, 81%, Ranked 32nd). I build web, mobile, and API automation systems in Python, inspect network traffic and HAR logs to debug unstable flows, and build full-stack web applications.
+
+- **Currently Learning & Building:** Expanding my full-stack engineering skills through **DEPI (Digital Egypt Pioneers Initiative)** projects, focusing on **Java, Spring Boot, React, and relational SQL databases**.
 
 ---
 
@@ -18,26 +21,30 @@ I build web, mobile, and API automation systems in Python, inspect network traff
 
 ---
 
-### Currently Learning & Building
-- Expanding my full-stack engineering skills through **DEPI (Digital Egypt Pioneers Initiative)** projects, focusing on **Java, Spring Boot, React, and relational SQL databases**.
-
----
-
-### Tech Stack
+### Languages and Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,selenium,pytest,android,react,nextjs,tailwind,java,cpp,mysql,php,laravel,firebase,git,docker" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=py,selenium,pytest,android,react,nextjs,tailwind,java,cpp,mysql,php,laravel,firebase,git,docker&perline=8" alt="Languages and Tools" />
 </p>
 
 ---
 
-### Highlighted Work
-- **CamVitals (Graduation Project, Excellent):** Contactless webcam rPPG vital-signs estimation system with Python data pipelines collecting labeled datasets from dynamic web sources.
-- **Parallel Android & API Automation Engine:** Multithreaded Python framework orchestrating isolated Android emulators (Appium/ADB) and direct HTTP/API workflows with CLI controls and Google Sheets/Firebase reporting.
-- **SwiftPay Billing & Inventory System:** Java Swing desktop billing application backed by a relational MySQL database.
-- **Driving School Management System:** Multithreaded C++ OOP application automating client registration and session scheduling.
+### Connect With Me
+<p align="left">
+  <a href="mailto:mahmoud.ashraf.ak@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://www.linkedin.com/in/mahmoudagad/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
 ---
 
-### Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mahmoudagad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoudagad/)
-[![Email](https://img.shields.io/badge/Email-mahmoud.ashraf.ak%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahmoud.ashraf.ak@gmail.com)
+### GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Magic4k&show_icons=true&theme=tokyonight&hide_border=false" height="175" alt="Mahmoud Ashraf GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=Magic4k&theme=tokyonight" height="175" alt="GitHub Streak" />
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Magic4k&layout=compact&theme=tokyonight" height="165" alt="Most Used Languages" />
+</p>
