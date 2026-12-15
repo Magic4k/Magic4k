@@ -1,16 +1,38 @@
-## Hi there 👋
+<p align="center">
+  <img src="./banner.gif" alt="Mahmoud Ashraf - Software Engineer (Automation & QA)" width="100%" />
+</p>
 
-<!--
-**Magic4k/Magic4k** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Mahmoud Ashraf
 
-Here are some ideas to get you started:
+**Software Engineer specializing in Automation & QA** | B.Sc. in Computer & Systems Engineering, Helwan University (2025, Very Good, 81%, Ranked 32nd).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build web, mobile, and API automation systems in Python, inspect network traffic and HAR logs to isolate flaky flows, and develop full-stack web applications.
+
+---
+
+### What I Work On
+- **Web & Anti-Detect Automation:** Playwright, Selenium, SeleniumBase, Pytest, Camoufox, Patchright, nodriver, undetected-chromedriver
+- **Mobile & Desktop Automation:** Appium, UiAutomator2, ADB (parallel Android emulators), OpenCV, PyAutoGUI
+- **API, Backend & Mail Pipelines:** RESTful APIs, `requests`, `curl_cffi`, HAR traffic analysis, POP3/SMTP inbox fetchers, PHP/Laravel, MySQL, Firebase
+- **Frontend & Infra:** React, Next.js, Tailwind CSS, Java, C++, Git/GitHub, Docker & CI/CD basics
+
+---
+
+### Tech Stack
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,selenium,pytest,android,react,nextjs,tailwind,java,cpp,mysql,php,laravel,firebase,git,docker" alt="Tech Stack" />
+</p>
+
+---
+
+### Highlighted Work
+- **CamVitals (Graduation Project, Excellent):** Contactless webcam rPPG vital-signs estimation system with Python data pipelines collecting labeled datasets from dynamic web sources.
+- **Parallel Android & API Automation Engine:** Multithreaded Python framework orchestrating isolated Android emulators (Appium/ADB) and direct HTTP/API workflows with CLI controls and Google Sheets/Firebase reporting.
+- **SwiftPay Billing & Inventory System:** Java Swing desktop billing application backed by a relational MySQL database.
+- **Driving School Management System:** Multithreaded C++ OOP application automating client registration and session scheduling.
+
+---
+
+### Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mahmoudagad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoudagad/)
+[![Email](https://img.shields.io/badge/Email-mahmoud.ashraf.ak%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahmoud.ashraf.ak@gmail.com)
