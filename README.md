@@ -28,6 +28,18 @@ Software Engineer specializing in **Automation & QA** with a B.Sc. in Computer &
 
 ---
 
+### Featured Projects
+| Project | Tech Stack | Highlights |
+| :--- | :--- | :--- |
+| [**CamVitals (Web + AI)**](https://github.com/Magic4k/camvitals) | Next.js, TypeScript, rPPG, MediaPipe, Azure | Graduation Project (**Excellent**): Contactless webcam vital signs estimation platform + 71-slide technical presentation. |
+| [**CamVitals Mobile App**](https://github.com/Magic4k/CamVitals-Mobile-App) | React Native (Expo), Firebase | Cross-platform patient/doctor app with role-based auth, vital signs capture, charts, video calls, and clinic maps. |
+| [**SwiftPay Billing System**](https://github.com/Magic4k/Billing_System_final) | Java Swing, MySQL, JDBC | Desktop billing, inventory, and invoice management system with relational DB schema and SRS documentation. |
+| [**Handwritten Math Calculator**](https://github.com/Magic4k/handWrittingCalculator) | Python, YOLOv10, OpenCV, Tkinter | Interactive whiteboard that recognizes handwritten digits/operators and evaluates equations in real time. |
+| [**16-Bit MIPS Processor**](https://github.com/Magic4k/MIPS_processor_using_VHDL) | VHDL, Digital Design | Single-cycle 16-bit MIPS processor (ALU, Control Unit, Register File, ROM, SRAM, Testbench). |
+| [**Bare-Metal ATmega32 RC Car**](https://github.com/Magic4k/RC-Car) | Embedded C, ATmega32, MCAL/HAL | Custom bare-metal drivers (GPIO, UART, PWM, Timers) controlling a Bluetooth RC car with report. |
+
+---
+
 ### Connect With Me
 <p align="left">
   <a href="mailto:mahmoud.ashraf.ak@gmail.com">
@@ -36,15 +48,4 @@ Software Engineer specializing in **Automation & QA** with a B.Sc. in Computer &
   <a href="https://www.linkedin.com/in/mahmoudagad/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-</p>
-
----
-
-### GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Magic4k&show_icons=true&theme=tokyonight&hide_border=false" height="175" alt="Mahmoud Ashraf GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=Magic4k&theme=tokyonight" height="175" alt="GitHub Streak" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Magic4k&layout=compact&theme=tokyonight" height="165" alt="Most Used Languages" />
 </p>
