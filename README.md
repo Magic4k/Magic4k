@@ -18,6 +18,11 @@ I build web, mobile, and API automation systems in Python, inspect network traff
 
 ---
 
+### Currently Learning & Building
+- Expanding my full-stack engineering skills through **DEPI (Digital Egypt Pioneers Initiative)** projects, focusing on **Java, Spring Boot, React, and relational SQL databases**.
+
+---
+
 ### Tech Stack
 <p align="left">
   <img src="https://skillicons.dev/icons?i=py,selenium,pytest,android,react,nextjs,tailwind,java,cpp,mysql,php,laravel,firebase,git,docker" alt="Tech Stack" />
