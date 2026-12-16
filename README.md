@@ -31,6 +31,7 @@ Software Engineer specializing in **Automation & QA** with a B.Sc. in Computer &
 ### Featured Projects
 | Project | Tech Stack | Highlights |
 | :--- | :--- | :--- |
+| [**my_requests_engine**](https://github.com/Magic4k/my_requests_engine) | Python, `requests`, `curl_cffi`, Pytest, GitHub Actions | Modular HTTP session & multithreaded flow engine with TLS/fingerprint management, proxy pooling, HMAC signing, circuit breaker, and crash-safe queues. |
 | [**CamVitals (Web + AI)**](https://github.com/Magic4k/camvitals) | Next.js, TypeScript, rPPG, MediaPipe, Azure | Graduation Project (**Excellent**): Contactless webcam vital signs estimation platform + 71-slide technical presentation. |
 | [**CamVitals Mobile App**](https://github.com/Magic4k/CamVitals-Mobile-App) | React Native (Expo), Firebase | Cross-platform patient/doctor app with role-based auth, vital signs capture, charts, video calls, and clinic maps. |
 | [**SwiftPay Billing System**](https://github.com/Magic4k/Billing_System_final) | Java Swing, MySQL, JDBC | Desktop billing, inventory, and invoice management system with relational DB schema and SRS documentation. |
